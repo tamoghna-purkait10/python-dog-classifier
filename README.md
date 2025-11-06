@@ -9,8 +9,7 @@ A pre‑trained dog breed classifier to identify dog breeds from uploaded images
   - [Prerequisites](#prerequisites)  
   - [Installation](#installation)  
   - [Usage](#usage)  
-- [Project Structure](#project-structure)  
-- [Model & Data](#model--data)  
+- [Model](#model) 
 - [Contributing](#contributing)  
 - [Contact](#contact)
 
@@ -39,7 +38,8 @@ Make sure you have the following installed:
    ```  
 2. Install required packages:  
    ```bash
-   pip install -r requirements.txt
+   pip install torch
+   pip install torchvision
    ```  
 
 ### Usage  
@@ -49,25 +49,14 @@ Make sure you have the following installed:
    python check_images.py --dir uploaded_images/ --arch vgg #you can use vgg, resnet or alexnet
    ```  
 3. The script will output the predicted breed (and optionally a confidence score).  
+4. If you want to run all the models at once :
+   ```bash
+   sh run_models_batch.sh  # this is for the images stored inside pet_images/ directory
+   sh run_models_batch_uploaded.sh   # this is for the images stored inside uploaded_images/ directory
+   ```
 
-*(Add more usage details if you have a web interface or other modes.)*
-
-## Project Structure  
-Here’s a high‑level overview of the repository layout:
-```
-python‑dog‑classifier/
-├── data/                   # (If you include sample images, labels, etc.)
-├── models/                 # Pre‑trained model files (weights, architecture)
-├── classify.py             # Main script for classification
-├── requirements.txt        # Python dependencies
-├── README.md               # This README
-└── …                       # Other modules / utilities
-```
-
-## Model & Data  
-- The model is pre‑trained (insert details about architecture: e.g., ResNet50, MobileNet, etc., if known).  
-- The data used for training (or fine‑tuning) includes (if applicable) dataset name / number of classes / source.  
-- (Optional) If you allow retraining or fine‑tuning, document how to do so.
+## Model 
+- The model is pre‑trained with archs resnet18, alexnet & vgg16
 
 ## Contributing  
 Contributions are welcome! Here’s how you can help:  
