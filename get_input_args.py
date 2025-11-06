@@ -1,7 +1,4 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-# */AIPND-revision/intropyproject-classify-pet-images/get_input_args.py
-#                                                                             
+#
 # PROGRAMMER: Tamoghna Purkait
 # DATE CREATED: 5th Nov, 2025                                  
 # REVISED DATE: 
@@ -17,10 +14,6 @@
 # Imports python modules
 import argparse
 
-# TODO 1: Define get_input_args function below please be certain to replace None
-#       in the return statement with parser.parse_args() parsed argument 
-#       collection that you created with this function
-# 
 def get_input_args():
     """
     Retrieves and parses the 3 command line arguments provided by the user when
@@ -38,15 +31,12 @@ def get_input_args():
     Returns:
      parse_args() -data structure that stores the command line arguments object  
     """
-    # Create Parse using ArgumentParser
     parser = argparse.ArgumentParser()
-    
-    # Create 3 command line arguments as mentioned above using add_argument() from ArguementParser method
+
     parser.add_argument('--dir', type = str, default = 'pet_images/', help = 'path to the folder of pet images')
     parser.add_argument('--arch', type = str, default = 'vgg', help = 'CNN model architecture used')
     parser.add_argument('--dogfile', type = str, default = 'dognames.txt', help = 'text filew with dog names')
     
     in_args = parser.parse_args()
-    # Replace None with parser.parse_args() parsed argument collection that 
-    # you created with this function 
+
     return in_args
