@@ -310,7 +310,7 @@ PetLabelDog: 1  ClassLabelDog: 1
 
  ** Statistics from calculates_results_stats() function:
 N Images: 40  N Dog Images: 30  N NotDog Images: 10 
-Pct Corr dog: 100.0 Pct Corr NOTdog: 100.0  Pct Corr Breed:  90.0
+Pct Corr dog: 100.0 Pct Corr NOTdog:  90.0  Pct Corr Breed:  90.0
 
  ** Check Statistics - calculated from this function as a check:
 N Images: 40  N Dog Images: 30  N NotDog Images: 10 
@@ -320,9 +320,9 @@ Number of dog images : 30
 Number of "Not-a" Dog Images : 10
 % Correct Dogs : 100.0
 % Correct Breed : 90.0
-% Correct "Not-a" Dog : 100.0
+% Correct "Not-a" Dog : 90.0
 % Match : 82.5
-Misclassified Dogs : 3
+Misclassified Dogs : 4
 Misclassified breeds : 3
 
-** Total Elapsed Runtime: 0:0:1
+** Total Elapsed Runtime: 0:0:2

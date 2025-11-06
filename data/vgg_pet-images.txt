@@ -325,4 +325,4 @@ Number of "Not-a" Dog Images : 10
 Misclassified Dogs : 2
 Misclassified breeds : 2
 
-** Total Elapsed Runtime: 0:0:7
+** Total Elapsed Runtime: 0:0:9

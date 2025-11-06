@@ -88,7 +88,8 @@ def calculates_results_stats(results_dic):
             if value[4] == 1:    # number of correctly classified dog images
                 results_stats_dic['n_correct_dogs'] += 1
         else:    # number of correctly classified NON-dog images
-            results_stats_dic['n_correct_notdogs'] += 1
+            if value[4] == 0:
+                results_stats_dic['n_correct_notdogs'] += 1
 
         if value[2] == 1:    # number of matches between pet & classifier labels
             results_stats_dic['n_match'] += 1
