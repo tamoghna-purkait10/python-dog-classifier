@@ -5,7 +5,6 @@ A pre‑trained dog breed classifier to identify dog breeds from uploaded images
 ## Table of Contents
 - [About](#about)  
 - [Features](#features)  
-- [Demo](#demo)  
 - [Getting Started](#getting-started)  
   - [Prerequisites](#prerequisites)  
   - [Installation](#installation)  
@@ -23,9 +22,6 @@ This project provides a dog breed classifier built in Python. Users can upload a
 - Predicts the dog breed from the image  
 - Uses a pre‑trained model (no need to train from scratch)  
 - Easy to set up and run locally  
-
-## Demo  
-*(Optional: Insert screenshots or GIFs of the classifier in action here.)*
 
 ## Getting Started
 
